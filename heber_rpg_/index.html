@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mochila Arcana de Valdrik</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;900&family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@400;600&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- Partículas de fundo -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Painel de Sensor de Janela (Requisito 2.3) -->
+    <div class="sensor-painel" id="sensorJanela">
+        <span class="sensor-icone">🔮</span>
+        <span id="sensorTexto">Iniciando sensor arcano...</span>
+    </div>
+
+    <!-- Cabeçalho -->
+    <header class="cabecalho">
+        <div class="cabecalho-inner">
+            <div class="brasao">⚔️</div>
+            <div class="cabecalho-titulo">
+                <p class="cabecalho-subtitulo">Mochila Infinita de JavaScript</p>
+                <h1 class="titulo-principal">Valdrik Ironforge</h1>
+                <p class="cabecalho-lore">Vila de Valirian · Inventário Arcano</p>
+            </div>
+            <div class="brasao">🛡️</div>
+        </div>
+    </header>
+
+    <!-- Mensagem de ouro / erro -->
+    <div class="mensagem-ouro" id="mensagemOuro"></div>
+
+    <!-- Controles principais -->
+    <section class="controles">
+        <div class="controles-grid">
+
+            <div class="painel-controle">
+                <h2 class="painel-titulo">⚗️ Feitiços Arcanos</h2>
+                <div class="botoes-acoes">
+                    <button class="btn btn-desconto" id="btnDesconto">
+                        <span class="btn-icone">💰</span>
+                        <span>Pechincha Arcana<br><small>−10% em tudo</small></span>
+                    </button>
+                    <button class="btn btn-pocoes" id="btnFiltrarPocoes">
+                        <span class="btn-icone">🧪</span>
+                        <span>Visão Alquímica<br><small>Ver só Poções</small></span>
+                    </button>
+                    <button class="btn btn-todos" id="btnTodos">
+                        <span class="btn-icone">📦</span>
+                        <span>Ver Tudo<br><small>Restaurar mochila</small></span>
+                    </button>
+                    <button class="btn btn-ouro" id="btnContarOuro">
+                        <span class="btn-icone">🪙</span>
+                        <span>Contar Ouro<br><small>Total patrimonial</small></span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="painel-controle">
+                <h2 class="painel-titulo">🛒 Comprar e Guardar</h2>
+                <div class="formulario-wrapper">
+                    <input class="campo" type="text" id="campoNome" placeholder="Nome do item" required />
+                    <input class="campo" type="number" id="campoPreco" placeholder="Preço (ouro)" min="1" required />
+                    <input class="campo" type="number" id="campoQtd" placeholder="Quantidade" min="1" required />
+                    <input class="campo" type="text" id="campoCategoria" placeholder="Categoria (ex: Poções)"
+                        required />
+                    <button class="btn btn-comprar" id="btnComprar">
+                        <span>⚔️ Adicionar à Mochila</span>
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Grade de inventário -->
+    <section class="secao-inventario">
+        <div class="secao-titulo-wrapper">
+            <h2 class="secao-titulo">📦 Conteúdo da Mochila</h2>
+            <span class="contador-itens" id="contadorItens">0 itens</span>
+        </div>
+        <div class="grade-inventario" id="gradeInventario"></div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="rodape">
+        <p>⚔️ Sistema de Inventário Arcano · Escola SENAI · Prof. Heber Castro · Desenvolvimento Web Front-End ⚔️</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
